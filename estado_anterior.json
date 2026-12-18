@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "17/12/2026 18:44",
+  "ultima_atualizacao": "18/12/2026 13:32",
   "dados": {
     "Maisons unifamiliales à Elmen": {
       "url": "https://snhbm.lu/projets/vente/bien/rev-ke2-mu/",
@@ -103,14 +103,6 @@
           "status": "Disponível",
           "chambres": "3 ch.",
           "surface": "95,48 m²",
-          "preco": "278 132 €"
-        },
-        "087": {
-          "codigo": "087",
-          "ref_completa": "087",
-          "status": "Disponível",
-          "chambres": "1 ch.",
-          "surface": "49,31 m²",
           "preco": "277 397 €"
         },
         "088": {
@@ -159,7 +151,15 @@
           "status": "Reservado",
           "chambres": "1 ch.",
           "surface": "48,42 m²",
-          "preco": "295 959 €"
+          "preco": "278 132 €"
+        },
+        "087": {
+          "codigo": "087",
+          "ref_completa": "087 - réservé",
+          "status": "Reservado",
+          "chambres": "1 ch.",
+          "surface": "49,31 m²",
+          "preco": "511 282 €"
         },
         "089": {
           "codigo": "089",
@@ -167,14 +167,14 @@
           "status": "Reservado",
           "chambres": "3 ch.",
           "surface": "96,44 m²",
-          "preco": "590 349 €"
+          "preco": "484 563 €"
         },
         "090": {
           "codigo": "090",
           "ref_completa": "090 - vendu",
           "status": "Vendido",
-          "chambres": "3 ch.",
-          "surface": "95,48 m²",
+          "chambres": "4 ch.",
+          "surface": "115,43 m²",
           "preco": "291 147 €"
         },
         "091": {
@@ -223,23 +223,15 @@
           "status": "Reservado",
           "chambres": "1 ch.",
           "surface": "100,53 m²",
-          "preco": "458 937 €"
+          "preco": "392 710 €"
         },
         "102": {
           "codigo": "102",
-          "ref_completa": "102 - vendu",
-          "status": "Vendido",
+          "ref_completa": "102 - réservé",
+          "status": "Reservado",
           "chambres": "1 ch.",
-          "surface": "77,21 m²",
-          "preco": "540 405 €"
-        },
-        "103": {
-          "codigo": "103",
-          "ref_completa": "103 - vendu",
-          "status": "Vendido",
-          "chambres": "2 ch.",
-          "surface": "104,55 m²",
-          "preco": "479 088 €"
+          "surface": "88,81 m²",
+          "preco": "394 840 €"
         },
         "105": {
           "codigo": "105",
@@ -247,14 +239,6 @@
           "status": "Reservado",
           "chambres": "2 ch.",
           "surface": "77,21 m²",
-          "preco": "494 429 €"
-        },
-        "107": {
-          "codigo": "107",
-          "ref_completa": "107 - réservé",
-          "status": "Reservado",
-          "chambres": "2 ch.",
-          "surface": "95,46 m²",
           "preco": "479 088 €"
         },
         "108": {
@@ -283,19 +267,19 @@
         },
         "113": {
           "codigo": "113",
-          "ref_completa": "113 - réservé",
-          "status": "Reservado",
+          "ref_completa": "113 - vendu",
+          "status": "Vendido",
           "chambres": "2 ch.",
           "surface": "100,53 m²",
-          "preco": "419 824 €"
+          "preco": "460 572 €"
         },
         "114": {
           "codigo": "114",
-          "ref_completa": "114 - réservé",
-          "status": "Reservado",
+          "ref_completa": "114 - vendu",
+          "status": "Vendido",
           "chambres": "2 ch.",
           "surface": "88,81 m²",
-          "preco": "467 969 €"
+          "preco": "364 891 €"
         },
         "115": {
           "codigo": "115",
@@ -319,14 +303,6 @@
           "status": "Reservado",
           "chambres": "3 ch.",
           "surface": "89,85 m²",
-          "preco": "550 877 €"
-        },
-        "124": {
-          "codigo": "124",
-          "ref_completa": "124 - réservé",
-          "status": "Reservado",
-          "chambres": "3 ch.",
-          "surface": "94,20 m²",
           "preco": "486 272 €"
         },
         "125": {
@@ -359,7 +335,7 @@
           "status": "Vendido",
           "chambres": "3 ch.",
           "surface": "96,44 m²",
-          "preco": "291 147 €"
+          "preco": "295 959 €"
         },
         "097": {
           "codigo": "097",
@@ -367,7 +343,15 @@
           "status": "Vendido",
           "chambres": "1 ch.",
           "surface": "95,46 m²",
-          "preco": "392 710 €"
+          "preco": "540 405 €"
+        },
+        "103": {
+          "codigo": "103",
+          "ref_completa": "103 - vendu",
+          "status": "Vendido",
+          "chambres": "1 ch.",
+          "surface": "89,32 m²",
+          "preco": "479 088 €"
         },
         "104": {
           "codigo": "104",
@@ -383,6 +367,14 @@
           "status": "Vendido",
           "chambres": "2 ch.",
           "surface": "59,95 m²",
+          "preco": "494 429 €"
+        },
+        "107": {
+          "codigo": "107",
+          "ref_completa": "107 - vendu",
+          "status": "Vendido",
+          "chambres": "2 ch.",
+          "surface": "95,46 m²",
           "preco": "540 403 €"
         },
         "109": {
@@ -399,7 +391,7 @@
           "status": "Vendido",
           "chambres": "2 ch.",
           "surface": "59,95 m²",
-          "preco": "364 891 €"
+          "preco": "519 521 €"
         },
         "117": {
           "codigo": "117",
@@ -423,6 +415,14 @@
           "status": "Vendido",
           "chambres": "3 ch.",
           "surface": "63,95 m²",
+          "preco": "550 877 €"
+        },
+        "124": {
+          "codigo": "124",
+          "ref_completa": "124 - vendu",
+          "status": "Vendido",
+          "chambres": "3 ch.",
+          "surface": "94,20 m²",
           "preco": "Prix de vente avec participation financière : prix à payer par l’acquéreur sous condition de respecter les critères d’éligibilité pour acquérir un logement abordable. Un certificat d’éligibilité à la vente abordable émis par le service des Aides au Logement fera foi dans le dossier de candidature. Remboursement TVA 50.000 € déduit."
         }
       }
@@ -466,6 +466,60 @@
     }
   },
   "historico": [
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "087",
+      "de": "Disponível",
+      "para": "Reservado",
+      "preco": "511 282 €",
+      "chambres": "1 ch."
+    },
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "102",
+      "de": "Vendido",
+      "para": "Reservado",
+      "preco": "394 840 €",
+      "chambres": "1 ch."
+    },
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "113",
+      "de": "Reservado",
+      "para": "Vendido",
+      "preco": "460 572 €",
+      "chambres": "2 ch."
+    },
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "114",
+      "de": "Reservado",
+      "para": "Vendido",
+      "preco": "364 891 €",
+      "chambres": "2 ch."
+    },
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "107",
+      "de": "Reservado",
+      "para": "Vendido",
+      "preco": "540 403 €",
+      "chambres": "2 ch."
+    },
+    {
+      "data": "18/12/2026 13:32",
+      "projeto": "Appartements à Luxembourg-Bonnevoie",
+      "imovel": "124",
+      "de": "Reservado",
+      "para": "Vendido",
+      "preco": "Prix de vente avec participation financière : prix à payer par l’acquéreur sous condition de respecter les critères d’éligibilité pour acquérir un logement abordable. Un certificat d’éligibilité à la vente abordable émis par le service des Aides au Logement fera foi dans le dossier de candidature. Remboursement TVA 50.000 € déduit.",
+      "chambres": "3 ch."
+    },
     {
       "data": "20/11/2026 15:51",
       "projeto": "Maisons unifamiliales à Elmen",
@@ -681,60 +735,6 @@
       "para": "Reservado",
       "preco": "418 980 €",
       "chambres": "4 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Maisons unifamiliales à Elmen",
-      "imovel": "IH3056",
-      "de": "Disponível",
-      "para": "Reservado",
-      "preco": "645 878 €",
-      "chambres": "4 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Maisons unifamiliales à Elmen",
-      "imovel": "IH3060",
-      "de": "Disponível",
-      "para": "Reservado",
-      "preco": "655 840 €",
-      "chambres": "4 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Appartements à Luxembourg-Bonnevoie",
-      "imovel": "099",
-      "de": "Reservado",
-      "para": "Disponível",
-      "preco": "492 706 €",
-      "chambres": "1 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Appartements à Luxembourg-Bonnevoie",
-      "imovel": "082",
-      "de": "Disponível",
-      "para": "Reservado",
-      "preco": "278 132 €",
-      "chambres": "1 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Appartements à Luxembourg-Bonnevoie",
-      "imovel": "083",
-      "de": "Disponível",
-      "para": "Reservado",
-      "preco": "295 959 €",
-      "chambres": "1 ch."
-    },
-    {
-      "data": "28/09/2026 14:47",
-      "projeto": "Appartements à Luxembourg-Bonnevoie",
-      "imovel": "087",
-      "de": "Disponível",
-      "para": "Reservado",
-      "preco": "277 397 €",
-      "chambres": "1 ch."
     }
   ]
 }
